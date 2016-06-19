@@ -1,0 +1,19 @@
+### 2016-06-15
+
+- Create bandwidth-monitor program for displaying bandwidth throughput on LAN -> Internet (No WiFi!)
+- Install pfsense in Virtualbox for testing
+- pfsense does support ntopng. Seems to be overkill for this purpose.
+- What is our purpose? What do we want to collect?
+    - Defined what we want to collect. Now how do we collect it?
+- Research pfsense statistic collection software
+    - There seems to be no suitable software to do what I want.
+- Scratching pfsense
+- Update Requirements
+- How will we know that Bob owns devices X, Y and Z?
+    - X: IP, MAC
+    - IP can change at any time. DHCP is required
+    - MAC can be spoofed
+    - We will assume that MAC address stays constant
+    - As time progresses we can start linking MAC addresses or IP with actual people.
+        - Bob owns x, y and z. So group those connections under his name
+- Problem: Virtual machine comes online. Can it be linked to a user?
