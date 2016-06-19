@@ -1,5 +1,10 @@
-### 2016-06-15
+## 2016-06-19
+- Tried to build ntopng on Linux Mint. Almost gave me cancer.
+- Investigating software
+- iptables seems to be good. ip Accounting
+- Try to use tcpdump to do stuff
 
+## 2016-06-15
 - Create bandwidth-monitor program for displaying bandwidth throughput on LAN -> Internet (No WiFi!)
 - Install pfsense in Virtualbox for testing
 - pfsense does support ntopng. Seems to be overkill for this purpose.
