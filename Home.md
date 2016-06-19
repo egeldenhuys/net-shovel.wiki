@@ -1,6 +1,3 @@
-Bandwidth Thief
-===============
-
 ## Problem
 A machine on the network is consuming all the Internet bandwidth, causing other machines to be unable to access the Internet reliably.
 
