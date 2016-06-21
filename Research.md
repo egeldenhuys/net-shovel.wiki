@@ -24,10 +24,10 @@ and returning a summary
 
 ### Research Buffer
 - QoS
-- MAC address
-- Device connected to AP, does end router know original MAC?
 - Possible with only one NIC?
 - What information does a packet contain?
+- Define: router, access point, switch, hub, managed switch.
+- Draw up network diagram of Commune
 
 #### Software for Linux
 - conntrackd

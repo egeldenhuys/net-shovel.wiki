@@ -1,5 +1,11 @@
 ## 2016-06-21
 - Purge research document
+- MAC can be used to identify devices on the LAN. However if the devices
+are behind a router/switch(?) the MAC seen at the end will be the MAC of
+the router.
+    - EG: evert-box sends to MAC of evert-red-PC.
+- There is a difference between a router and a switch!
+- See https://serverfault.com/questions/347698/ethernet-frames-what-are-the-source-and-destination-mac-addresses
 
 ## 2016-06-19
 - Tried to build ntopng on Linux Mint. Almost gave me cancer.

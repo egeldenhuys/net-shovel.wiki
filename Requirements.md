@@ -32,6 +32,8 @@ We will do this by collecting network statistics
     - MAC/IP x and y belongs to Bob. Count traffic from x and y under his account
 - **Display statistics** to registered users
     - Make it possible to Jane can see how much data she has left
+- Collect and display **MAC Addresses** for further identification
+
 
 ### Client <-> Host Data Transfered
 
@@ -45,3 +47,5 @@ Which becomes:
 | Client | Host | Download | upload |
 | ------ | ---- | -------- | ------ |
 | 192.168.1.103 | Dropbox.com | 104 MiB | 1.87 GiB
+
+Also display client MAC address.
