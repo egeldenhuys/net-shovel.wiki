@@ -1,3 +1,6 @@
+## 2016-06-21
+- Purge research document
+
 ## 2016-06-19
 - Tried to build ntopng on Linux Mint. Almost gave me cancer.
 - Investigating software

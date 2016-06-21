@@ -1,15 +1,22 @@
 ## Current Plan
-~~pfsense~~
 
-iptables
+### Network Setup
 
-tcpdump
+`LAN/WiFi -> Access Point -> Linux Machine -> Modem Router -> Internet`
 
-`LAN + WiFi -> Access Point -> Linux Machine -> Modem Router -> Internet`
+### Software
+- iptables for routing
+- tcpdump for dumping packets
+- Something for gathering statistics based on dumped packets
 
-The Linux machine will simply pass the traffic along, while collecting statistics
+### Process
+- Dump packets to RAM, periodically inspect the packets, collecting statistics
+and returning a summary
+- Combine the summary for the packets with the overall summary
+- Remove old packet capture files from memory
+- Need to transition the capture as to not lose any packets
 
-## Possible solutions
+## Relevant software
 - [iptables](https://wiki.archlinux.org/index.php/iptables)
 - [ipaudit](http://ipaudit.sourceforge.net/index.html)
 - [httpry](https://github.com/jbittel/httpry)
@@ -19,19 +26,9 @@ The Linux machine will simply pass the traffic along, while collecting statistic
 - QoS
 - MAC address
 - Device connected to AP, does end router know original MAC?
-- Problem: Virtual machine comes online. Can it be linked to a user?
-- Use Linux Server to authenticate users
-    - Authenticate LAN?
+- Possible with only one NIC?
+- What information does a packet contain?
 
 #### Software for Linux
 - conntrackd
-- ~~snort~~
-- ~~ntopng~~
-- ~~bandwidthd~~
-- ~~iftop~~
 - iptraf
-- ~~tcptrack~~
-- ~~Netwatch~~
-- ~~Trafshow~~
-- ~~Cacti~~
-- ~~wireshark~~
