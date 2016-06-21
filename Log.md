@@ -7,6 +7,16 @@ the router.
 - There is a difference between a router and a switch!
 - See https://serverfault.com/questions/347698/ethernet-frames-what-are-the-source-and-destination-mac-addresses
 
+### Authentication
+- Possible solution for authentication:
+- User uses web portal to authenticate with server. Server then adds
+them to firewall. They can then connect
+- Captive portal. Once they auth, allow their outgoing and incoming connections.
+- Will need to be based on IP.
+- How to detect when their IP changes?
+- Should not disrupt the user's regular browsing pattern and cut off active downloads.
+
+
 ## 2016-06-19
 - Tried to build ntopng on Linux Mint. Almost gave me cancer.
 - Investigating software
