@@ -1,33 +1,35 @@
 ## Current Plan
 ### Network Setup
 
-`LAN/WiFi -> Access Point -> Linux Machine -> Modem Router -> Internet`
+`LAN -> Access Point -> Linux Machine -> Modem Router -> Internet`
 
 ### Software
 - iptables for routing
 - tcpdump for dumping packets
-- Something for gathering statistics based on dumped packets
+- tcptrace for packet analysis
+- Own scripts for integrating and aggregating statistics
 
 ### Process
-- Dump packets to RAM, periodically inspect the packets, collecting statistics
-and returning a summary
-- Combine the summary for the packets with the overall summary
-- Remove old packet capture files from memory
-- Need to transition the capture as to not lose any packets
+- Use `tcpdump` to create pcap file
+- Analyze pcap file with tcptrace > trace_summary
+- Analyze each connection from the trace_summary using tcptrace on the pcap file
+- Aggregate statistics
+- Purge pcap file and traces
+- Repeat
 
 ## Relevant software
 - [iptables](https://wiki.archlinux.org/index.php/iptables)
-- [ipaudit](http://ipaudit.sourceforge.net/index.html)
 - [httpry](https://github.com/jbittel/httpry)
 - tcpdump
+- tcptrace
 
 ### Research Buffer
-- QoS
 - Possible with only one NIC?
-- What information does a packet contain?
+ - Use VLAN to achieve the following:
+ - `LAN -> Router -> Linux box -> Router -> Internet`
+ - `Internet -> Router -> Linux Box -> LAN`
 - Define: router, access point, switch, hub, managed switch.
 - Draw up network diagram of Commune
 
 #### Software for Linux
 - conntrackd
-- iptraf
