@@ -1,3 +1,7 @@
+## 2016-06-22
+- Work on prototypes
+- http://etd.lsu.edu/docs/available/etd-11112011-101742/unrestricted/Thesis_Kapri.pdf
+
 ## 2016-06-21
 - Purge research document
 - MAC can be used to identify devices on the LAN. However if the devices

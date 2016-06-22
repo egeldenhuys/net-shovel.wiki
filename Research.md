@@ -1,5 +1,4 @@
 ## Current Plan
-
 ### Network Setup
 
 `LAN/WiFi -> Access Point -> Linux Machine -> Modem Router -> Internet`
