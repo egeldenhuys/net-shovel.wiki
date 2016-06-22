@@ -1,3 +1,3 @@
 Welcome to the net-shovel wiki!
 
-The aim of net-shovel is to dig up statistics on your network traffic.
+net-shovel is currently in the planning stage. Documentation and progress will be kept up to date on the wiki.
