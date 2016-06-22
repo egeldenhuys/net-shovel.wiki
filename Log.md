@@ -1,6 +1,28 @@
 ## 2016-06-22
 - Work on prototypes
 - http://etd.lsu.edu/docs/available/etd-11112011-101742/unrestricted/Thesis_Kapri.pdf
+- Found thesis doing some things we want to do.
+- Most software out there is either overkill or does not produce the required output
+- tcpdump seems to be the right tool for capturing packets. Sticking with that.
+- Using tcptrace we can now see each `local:port remote:port` connection
+- However we want `local | remote | download | upload`
+- One method of achieving this would be to capture packets using tcpdump
+- Analyse the pcap file using tcptrace to produce a summary
+- We now have a bunch of numbered connections of `x: local:port remote:port'
+- We can get detailed stats by passing x and the pcap file to tcptrace
+- We now know how many bytes were transfered up and down for that connection.
+- We now have `source | remote | down | up`
+- We can now repeat the detail analysis for each connection in the pcap file
+- Then match the `source | remote` to aggregate the total down and up
+- However this sounds inefficient. Does tcptrace have to analyse the entire pcap
+file for each connection we want to get the bytes transfered?
+- After analysis we purge the pcap and the summary file from memory
+- Will need to store files in RAM in order to speed things up. 
+Only write summary to HDD for access by SSH
+- If all this works we now have
+ - `local | remote | down | up`
+- Might need to make the Requirements document more detailed to define what it is
+we actually need to collect and how we want to use it.
 
 ## 2016-06-21
 - Purge research document
