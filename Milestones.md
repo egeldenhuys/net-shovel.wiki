@@ -1,1 +1,13 @@
 - Forward Traffic
+- Capture traffic to file
+- Analyse traffic
+ - Produce pcap summary: `local | remote`
+ - Produce pcap summary: `local | remote | down | up`
+- Aggregate traffic
+ - Combine pcap summary with overall summary
+- Produce overall summary for
+ - minute
+ - hour
+ - day
+ - week
+ - month
