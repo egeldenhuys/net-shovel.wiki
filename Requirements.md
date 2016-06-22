@@ -6,7 +6,22 @@ Determine which machine is consuming all the bandwidth and limit/kick them.
 
 We will do this by collecting network statistics
 
-## Requirements
+## View the following statistics
+- `local | remote | down | up`
+- View top local down and up
+- Select local
+ - `remote | down | up`
+ - View total down, up for local
+ - View list of remotes for that local and their down, up
+ - Sort based on down, up
+- Select Remote
+ - View total down, up for remote
+ - View list of locals that connected to that remote
+ - View their down, up
+- View stats by minute, hour, day, week, month
+- View total down, up for that period
+
+## Requirements (PENDING REVIEW)
 - Collect the following statistics
     - **Data transfered** for each Client
     - Current **bandwidth** being used by each client
