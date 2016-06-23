@@ -1,3 +1,19 @@
+## 2016-06-23
+- Created the first prototype. see the `proto-get-connections` branch
+    - It captures packets for 1 min udng `tcptrace` and the produces a
+    summary using `tcptrace`
+- From here we can parse that file to produce the following, ignoring the ports
+    - `  1: 10.0.1.3:54750 - 192.168.1.1:80 (a2b)      385>  385<`
+    - -> `10.0.1.3 | 192.168.1.1`
+- Now we need a method of getting the bytes transfered for all connections
+and then aggregate them.
+    - Keep the pcap file.
+    - Pass the pcap file to tcptrace along with the connection number
+    - We now have the size for that connection
+    - However there might be many connections from the same src -> dst
+- **TODO:** Create algorithm for aggregating connection sizes
+
+
 ## 2016-06-22
 - Work on prototypes
 - http://etd.lsu.edu/docs/available/etd-11112011-101742/unrestricted/Thesis_Kapri.pdf
@@ -17,7 +33,7 @@
 - However this sounds inefficient. Does tcptrace have to analyse the entire pcap
 file for each connection we want to get the bytes transfered?
 - After analysis we purge the pcap and the summary file from memory
-- Will need to store files in RAM in order to speed things up. 
+- Will need to store files in RAM in order to speed things up.
 Only write summary to HDD for access by SSH
 - If all this works we now have
  - `local | remote | down | up`
