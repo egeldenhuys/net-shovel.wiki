@@ -20,6 +20,8 @@ We will do this by collecting network statistics
  - View their down, up
 - View stats by minute, hour, day, week, month
 - View total down, up for that period
+- To view stats for a smaller period, say 5 minutes. 
+ Then the total summary of those 5 minutes are combined and displayed
 
 ## Requirements (PENDING REVIEW)
 - Collect the following statistics
