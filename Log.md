@@ -1,3 +1,8 @@
+## 2016-06-25
+- Create prototype using python and dpkt
+    - Outputs the following given a pcap file:
+    - `src | dst | bytes`
+
 ## 2016-06-23
 - Created the first prototype. see the `proto-get-connections` branch
     - It captures packets for 1 min udng `tcptrace` and the produces a
