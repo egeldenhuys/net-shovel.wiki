@@ -7,6 +7,7 @@ Determine which machine is consuming all the bandwidth and limit/kick them.
 We will do this by collecting network statistics
 
 ## View the following statistics
+- Realtime view of who is using bandwidth
 - `local | remote | down | up`
 - View top local down and up
 - Select local
