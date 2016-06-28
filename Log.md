@@ -1,3 +1,7 @@
+## 2016-06-28
+- Create prototype to produce the following output
+    - `local | remote | down | up`
+
 ## 2016-06-25
 - Create prototype using python and dpkt
     - Outputs the following given a pcap file:
