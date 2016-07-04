@@ -1,4 +1,3 @@
 - [Home](home)
 - [Requirements](requirements)
-- [Milestones](Milestones)
 - [Log](log)
